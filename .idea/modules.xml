@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ProjectModuleManager">
+    <modules>
+      <module fileurl="file://$PROJECT_DIR$/AddTwoSum/AddTwoSum.iml" filepath="$PROJECT_DIR$/AddTwoSum/AddTwoSum.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Algorithm/Algorithm.iml" filepath="$PROJECT_DIR$/Algorithm/Algorithm.iml" />
+      <module fileurl="file://$PROJECT_DIR$/ArraylistE/ArraylistE.iml" filepath="$PROJECT_DIR$/ArraylistE/ArraylistE.iml" />
+      <module fileurl="file://$PROJECT_DIR$/DSA1649A.iml" filepath="$PROJECT_DIR$/DSA1649A.iml" />
+      <module fileurl="file://$PROJECT_DIR$/LinkedList/LinkedList.iml" filepath="$PROJECT_DIR$/LinkedList/LinkedList.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Merge Two Sorted Lists/Merge Two Sorted Lists.iml" filepath="$PROJECT_DIR$/Merge Two Sorted Lists/Merge Two Sorted Lists.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Queue/Queue.iml" filepath="$PROJECT_DIR$/Queue/Queue.iml" />
+      <module fileurl="file://$PROJECT_DIR$/RomantoInt/RomantoInt.iml" filepath="$PROJECT_DIR$/RomantoInt/RomantoInt.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Stack/Stack.iml" filepath="$PROJECT_DIR$/Stack/Stack.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Tree/Tree.iml" filepath="$PROJECT_DIR$/Tree/Tree.iml" />
+      <module fileurl="file://$PROJECT_DIR$/longestCommonPrefix/longestCommonPrefix.iml" filepath="$PROJECT_DIR$/longestCommonPrefix/longestCommonPrefix.iml" />
+      <module fileurl="file://$PROJECT_DIR$/palindromeNumber/palindromeNumber.iml" filepath="$PROJECT_DIR$/palindromeNumber/palindromeNumber.iml" />
+      <module fileurl="file://$PROJECT_DIR$/recursion/recursion.iml" filepath="$PROJECT_DIR$/recursion/recursion.iml" />
+      <module fileurl="file://$PROJECT_DIR$/substring/substring.iml" filepath="$PROJECT_DIR$/substring/substring.iml" />
+      <module fileurl="file://$PROJECT_DIR$/trie/trie.iml" filepath="$PROJECT_DIR$/trie/trie.iml" />
+    </modules>
+  </component>
+</project>
